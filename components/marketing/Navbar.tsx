@@ -9,6 +9,7 @@ import { assetPath } from "@/lib/asset-path";
 const NAV_LINKS = [
   { href: "/#tentang", label: "Tentang", sectionId: "tentang" },
   { href: "/#lini-produk", label: "Lini Produk", sectionId: "lini-produk" },
+  { href: "/jejaksorgum", label: "Jejak Sorgum" },
   { href: "/crack", label: "C'rack" },
   { href: "/#sorgteam", label: "Sorgteam", sectionId: "sorgteam" },
   { href: "/#toserba", label: "Toserba", sectionId: "toserba" },
@@ -32,7 +33,7 @@ function Brand({ dark = false }: { dark?: boolean }) {
   );
 }
 
-export function Navbar() {
+export function Navbar({ journey = false }: { journey?: boolean }) {
   const pathname = usePathname();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -67,7 +68,7 @@ export function Navbar() {
     return () => observer.disconnect();
   }, [pathname]);
 
-  const currentActiveSection = pathname === "/" ? activeSection : pathname;
+  const currentActiveSection = pathname === "/" ? activeSection : pathname.replace(/\/$/, "");
 
   const handleNavigation = (
     event: MouseEvent<HTMLAnchorElement>,
@@ -95,7 +96,18 @@ export function Navbar() {
 
   return (
     <>
-      <header
+      {journey ? (
+        <header id="header" className="trail-menu" data-compact={scrolled}>
+          <div className="trail-links">
+            <Link href="/" aria-label="Sorgtime — beranda" className="trail-logo"><Brand /></Link>
+            <a className="trail-map" href="#peta">Jelajahi peta ↗</a>
+            <nav aria-label="Jejak Sorgum">
+              <a href="#cerita">Cerita</a><a href="#olahan">Lini Produk</a><a href="#siklus">Siklus</a><a href="#kolaborasi">Kolaborasi</a>
+            </nav>
+          </div>
+          <button className="trail-toggle" aria-label="Buka menu" aria-expanded={sidebarOpen} onClick={()=>setSidebarOpen(true)}><span aria-hidden="true">☰</span> Menu</button>
+        </header>
+      ) : <header
         id="header"
         className={`fixed top-0 z-50 w-full px-5 transition-all duration-300 ease-out ${
           scrolled
@@ -108,17 +120,17 @@ export function Navbar() {
             scrolled ? "py-2" : "py-[10px]"
           }`}
         >
-          <Link href="/#tentang" aria-label="Sorgtime — beranda" className="lg:w-[210px] xl:w-[230px]">
+          <Link href="/#tentang" aria-label="Sorgtime — beranda" className="lg:w-[170px] xl:w-[230px]">
             <Brand />
           </Link>
 
-          <nav className="flex flex-1 shrink-0 items-center justify-end gap-5 xl:gap-[26px] max-lg:hidden">
+          <nav className="flex flex-1 shrink-0 items-center justify-end gap-3 xl:gap-[24px] max-lg:hidden">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={(event) => handleNavigation(event, link)}
-                className="group relative py-2 text-[11px] uppercase tracking-[0.04em] text-white"
+                className="group relative whitespace-nowrap py-2 text-[11px] uppercase tracking-[0.04em] text-white"
               >
                 {link.label}
                 <span className={`absolute inset-x-0 bottom-0 h-px bg-white transition-transform duration-300 ${currentActiveSection === link.href ? "scale-x-100" : "origin-right scale-x-0 group-hover:origin-left group-hover:scale-x-100"}`} />
@@ -139,11 +151,12 @@ export function Navbar() {
             </svg>
           </button>
         </div>
-      </header>
+      </header>}
 
       <div
+        inert={!sidebarOpen}
         aria-hidden={!sidebarOpen}
-        className={`fixed inset-0 z-[60] flex flex-col justify-between bg-janna text-black transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] ${
+        className={`fixed inset-0 z-[60] flex flex-col justify-between overflow-y-auto bg-janna text-black transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] ${
           sidebarOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -159,13 +172,13 @@ export function Navbar() {
           </button>
         </div>
 
-        <nav className="flex flex-1 flex-col justify-center px-5 py-8 font-hand text-[34px] uppercase leading-none">
+        <nav className="flex flex-1 flex-col justify-center px-5 py-8 font-hand text-[clamp(22px,3.8svh,34px)] uppercase leading-none">
           {NAV_LINKS.map((link, index) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={(event) => handleNavigation(event, link)}
-              className={`border-b border-black/20 py-3 transition-all duration-500 ${
+              className={`border-b border-black/20 py-[min(1.1svh,12px)] transition-all duration-500 ${
                 sidebarOpen ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
               }`}
               style={{ transitionDelay: sidebarOpen ? `${80 + index * 45}ms` : "0ms" }}

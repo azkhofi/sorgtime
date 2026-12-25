@@ -141,6 +141,9 @@ export function FooterTuku() {
                 <Link href="/#lini-produk" className="whitespace-pre-line text-sm leading-[23px] transition-colors md:leading-normal hover:text-fire-bush">
                   Menu
                 </Link>
+                <Link href="/jejaksorgum" className="text-sm leading-[23px] transition-colors md:leading-normal hover:text-fire-bush">
+                  Jejak Sorgum
+                </Link>
                 <Link href="/kemitraan" className="whitespace-pre-line text-sm leading-[23px] transition-colors md:leading-normal hover:text-fire-bush">
                   Kemitraan
                 </Link>

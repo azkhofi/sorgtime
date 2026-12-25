@@ -1,0 +1,116 @@
+[
+  {
+    "kode": "35",
+    "provinsi": "Jawa Timur",
+    "lokasi": "Jombang",
+    "judul": "Dua cara mengolah sorgum",
+    "cerita": "Di Jombang, ITS dan CV Agriutama meresmikan pabrik mini pemanis sorgum pada 2023. Pada 2025, tim ITS juga melaporkan penggunaan alat pengering biji sorgum di Jombang.",
+    "tahap": "innovate",
+    "sumber": [
+      {
+        "nama": "ITS, 2023",
+        "url": "https://www.its.ac.id/stp/dukung-ketahanan-pangan-its-luncurkan-smart-mini-sorghum-sweetener-factory/"
+      },
+      {
+        "nama": "ITS, 2025",
+        "url": "https://www.its.ac.id/news/tingkatkan-produktivitas-sorgum-kkn-abmas-its-kembangkan-spouted-bed/"
+      }
+    ]
+  },
+  {
+    "kode": "36",
+    "provinsi": "Banten",
+    "lokasi": "Cileles, Lebak",
+    "judul": "Menanam pilihan pangan lokal",
+    "cerita": "Pada November 2022, Cileles menjadi lokasi penanaman sorgum dalam kerja sama Pemprov Banten, TNI AL, dan Kadin Banten.",
+    "tahap": "cultivate",
+    "sumber": [
+      {
+        "nama": "Pemprov Banten, 2022",
+        "url": "https://penghubung.bantenprov.go.id/index.php/berita/perkuat-ketahanan-pangan-pemprov-banten-kerjasama-budidaya-sorgum-dengan-tni-al-dan-kadin"
+      }
+    ]
+  },
+  {
+    "kode": "32",
+    "provinsi": "Jawa Barat",
+    "lokasi": "Plumbon, Kabupaten Cirebon",
+    "judul": "Setelah panen, apa langkah berikutnya?",
+    "cerita": "Pada 5 Maret 2026, panen sorgum di Plumbon disertai penandatanganan komitmen bersama tentang pengolahan lahan sorgum.",
+    "tahap": "empower",
+    "sumber": [
+      {
+        "nama": "Disperindag Jawa Barat, 2026",
+        "url": "https://indag.jabarprov.go.id/postingan/panen-tanaman-sorgum-serta-penandatanganan-komitmen-bersama-tentang-pengolahan-lahan-sorgum-69aa5ec1d176d73b802d96e1"
+      }
+    ]
+  },
+  {
+    "kode": "33",
+    "provinsi": "Jawa Tengah",
+    "lokasi": "Wonogiri",
+    "judul": "Tiga nama dari Wonogiri",
+    "cerita": "Pada 2025, Dinas Pertanian Wonogiri melaporkan pendaftaran tiga varietas sorgum lokal. Namanya Baskoro Giri, Giri Kencana, dan Bismara.",
+    "tahap": "cultivate",
+    "sumber": [
+      {
+        "nama": "Dinas Pertanian Wonogiri, 2025",
+        "url": "https://dinaspertanian.wonogirikab.go.id/index.php/kabupaten-wonogiri-berhasil-mendaftarkan-tiga-varietas-sorgum-lokal/"
+      }
+    ]
+  },
+  {
+    "kode": "61",
+    "provinsi": "Kalimantan Barat",
+    "lokasi": "Entikong, Sanggau",
+    "judul": "Sorgum di dapur koperasi",
+    "cerita": "Di Entikong, anggota koperasi mengolah hasil uji tanam menjadi beras sorgum, nasi goreng sorgum, dan es sorgum. ANTARA mendokumentasikannya pada 2021.",
+    "tahap": "nourish",
+    "sumber": [
+      {
+        "nama": "ANTARA Kalbar, 2021",
+        "url": "https://kalbar.antaranews.com/berita/493125/menggarap-potensi-budidaya-sorgum-di-bumi-khatulistiwa"
+      }
+    ]
+  },
+  {
+    "kode": "64",
+    "provinsi": "Kalimantan Timur",
+    "lokasi": "Kutai Timur",
+    "judul": "Siapa yang membeli panen berikutnya?",
+    "cerita": "Pada 2025, Dinas Tanaman Pangan, Hortikultura dan Peternakan Kutai Timur menceritakan kendala mencari pembeli setelah uji tanam di Bengalon dan Rantau Pulung.",
+    "tahap": "sustain",
+    "sumber": [
+      {
+        "nama": "Nomor Satu Kaltim, 2025",
+        "url": "https://nomorsatukaltim.disway.id/kutim/read/64702/tidak-terserap-pasar-program-budidaya-sorgum-di-kutim-mandek"
+      }
+    ]
+  },
+  {
+    "kode": "53",
+    "provinsi": "Nusa Tenggara Timur",
+    "lokasi": "Flores Timur",
+    "judul": "Nama yang tumbuh bersama warga",
+    "cerita": "Di Flores Timur, sebagian warga mengenal sorgum sebagai wata blolong atau wata solor. Di dapur, bijinya bisa diolah menjadi beras sorgum, tepung, dan kue.",
+    "tahap": "nourish",
+    "sumber": [
+      {
+        "nama": "Dinas Pertanian dan Ketahanan Pangan NTT, 2026",
+        "url": "https://distankp.nttprov.go.id/sorgum-ntt-pangan-lokal-lahan-kering/"
+      }
+    ],
+    "statistikProvinsi": [
+      {
+        "tahun": 2024,
+        "luasPanenHa": 1953,
+        "produksiTon": 1700
+      },
+      {
+        "tahun": 2025,
+        "luasPanenHa": 691.8,
+        "produksiTon": 934.2
+      }
+    ]
+  }
+]

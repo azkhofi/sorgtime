@@ -33,6 +33,20 @@ const HERO_OUTLINES = [
     foreground: true,
   },
   {
+    src: assetPath("/sorgtime/outline_grinders.svg"),
+    label: "Grinder kopi — jelajahi Jejak Sorgum",
+    href: assetPath("/jejaksorgum"),
+    // The two grinders share a 192 × 256 crop at (536, 76) on the 1448 × 574 table.
+    style: {
+      left: `${(536 / 1448) * 100}%`,
+      width: `${(192 / 1448) * 100}%`,
+      bottom: "0",
+      marginBottom: `${((574 - 76 - 256) / 1448) * 100}%`,
+      aspectRatio: "192 / 256",
+    },
+    foreground: true,
+  },
+  {
     src: assetPath("/sorgtime/outline_franchise.webp"),
     label: "Informasi franchise dan lokasi Sorgtime",
     href: assetPath("/kemitraan"),
